@@ -1,0 +1,15 @@
+.git
+.gitignore
+.idea
+.vscode
+*.iml
+.env
+**/target
+frontend/node_modules
+frontend/dist
+node_modules
+.env.*
+coursework/
+backups/
+*.dump
+*.backup

@@ -1,0 +1,3 @@
+ALTER TABLE documents
+    ADD COLUMN IF NOT EXISTS document_number VARCHAR(100),
+    ADD COLUMN IF NOT EXISTS content TEXT;
